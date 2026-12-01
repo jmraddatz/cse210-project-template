@@ -1,6 +1,6 @@
 // I added a way for the user to go back to their most recent list of responses from the
-// Listing Activity. It can be found as an extra menu item, and an added function in the 
-// ListingActivity class.
+// Listing Activity if the list is populated. It can be found as an extra menu item, and 
+// an added function in the ListingActivity class.
 
 using System;
 
@@ -42,6 +42,7 @@ class Program
                 num3.Run();
             }
 
+            // Extra item
             else if (input == 4)
             {
                 num3.DisplayUserList();

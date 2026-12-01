@@ -66,6 +66,7 @@ public class ListingActivity : Activity
         return _responses;
     }
 
+    // Extra function
     public void DisplayUserList()
     {
         if (_responses.Count == 0)
