@@ -1,0 +1,33 @@
+Inheritance is to obtain attributes or abilites from something or someone. It is often seen when children have the same eye 
+color or color of hair as their parents. In programming it translates very directly. A programmer can create a class with 
+various attributes. Then the programmer can create child classes which all inherit the attributes found in the parent class.
+ On example is a Plant class. Each plant will have a name, location, and requirements for it to grow. The Fruit class needs
+  all the attributes of the Plant class, so it will inherit everything. I will also add things like if it's a berry or if it 
+  grows on a tree. The Vegetable class will also inherit all of the Plant class, but this one can contain things like if it 
+  is a squash or if it grows underground. 
+  Another example: 
+
+  The Activity class - 
+
+    protected string _name;
+    protected string _description;
+
+    public Activity()
+    {
+        // Member variables to be given values in child classes
+        _name = "";
+        _description = "";
+    }
+
+
+    The BreathingActivity class - 
+
+     public BreathingActivity()
+    {
+        _name = "Breathing Activity";
+        _description = "This activity is a guided breathing exercise intended to help you relax and calm your mind.";
+    }
+
+    The BreathingActivity class takes the _name and _description variables and assigns them values. There are other child 
+    classes of the Activity class that will assign their own _name and _description values just like the BreathingActivity 
+    class does. 
