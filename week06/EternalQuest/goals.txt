@@ -1,0 +1,5 @@
+2950
+SimpleGoal|Give a talk|Speak in Sacrament meeting when asked|100|True
+EternalGoal|Study scriptures|Study the scriptures everyday|50
+ChecklistGoal|Attend the temple|attent the temple|50|500|3|3
+ChecklistGoal|Service|Serve others|100|500|15|15
